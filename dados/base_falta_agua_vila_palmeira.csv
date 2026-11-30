@@ -1,0 +1,367 @@
+id_registro,data_ocorrencia,rua_logradouro,horario_inicio,horario_retorno,duracao_horas,frequencia_30d,nivel_impacto,problemas_relatados,categoria_problema,fonte_registro
+1,2026-09-11,Rua Almirante Tamandaré,06:55:00,2026-09-11 18:27:00,11.53,4,Alto,Roupa acumulada sem poder lavar,Atividades domésticas,Simulação educacional
+2,2026-09-21,Rua Santa Júlia,18:40:00,2026-09-22 04:38:00,9.97,8,Alto,Roupa acumulada sem poder lavar,Atividades domésticas,Simulação educacional
+3,2026-05-26,Rua Santa Júlia,08:45:00,2026-05-26 21:43:00,12.97,6,Alto,Redução da pressão nas torneiras,Pressão baixa,Simulação educacional
+4,2026-08-18,Rua Boa Esperança,11:35:00,2026-08-18 23:27:00,11.87,2,Médio,"Água saindo fraca, demora para encher o balde",Pressão baixa,Simulação educacional
+5,2026-09-26,Rua Santa Júlia,11:20:00,2026-09-26 23:45:00,12.42,7,Alto,Dificuldade para lavar roupas e limpar a casa,Atividades domésticas,Simulação educacional
+6,2026-04-25,Rua Boa Esperança,10:25:00,2026-04-25 20:09:00,9.73,2,Médio,Redução da pressão nas torneiras,Pressão baixa,Simulação educacional
+7,2026-05-02,Rua Santa Júlia,22:30:00,2026-05-03 17:48:00,19.3,7,Alto,Redução da pressão nas torneiras,Pressão baixa,Simulação educacional
+8,2026-07-02,Rua Santa Júlia,15:55:00,2026-07-03 05:20:00,13.42,6,Alto,"Água saindo fraca, demora para encher o balde",Pressão baixa,Simulação educacional
+9,2026-05-30,Rua Almirante Tamandaré,20:30:00,2026-05-31 07:28:00,10.97,5,Alto,Dificuldade para lavar roupas e limpar a casa,Atividades domésticas,Simulação educacional
+10,2026-05-24,Rua do Progresso,17:55:00,2026-05-25 03:39:00,9.73,1,Médio,Banhos adiados ou reduzidos,Higiene pessoal,Simulação educacional
+11,2026-08-15,Rua Daniel de La Touche,18:10:00,2026-08-16 04:11:00,10.02,4,Médio,Precisou pegar água com vizinho,Armazenamento,Simulação educacional
+12,2026-09-24,Rua dos Eucaliptos,14:50:00,2026-09-24 22:33:00,7.72,3,Médio,Roupa acumulada sem poder lavar,Atividades domésticas,Simulação educacional
+13,2026-06-20,  Rua Almirante Tamandaré ,11:05:00,2026-06-21 00:32:00,13.45,7,Alto,"Caixa d'água esvaziada, rotina familiar interrompida",Armazenamento,Simulação educacional
+14,2026-05-25,Rua do Progresso,17:30:00,2026-05-25 19:17:00,1.78,4,Baixo,Roupa acumulada sem poder lavar,Atividades domésticas,Simulação educacional
+15,2026-06-03,Rua Almirante Tamandaré,18:40:00,2026-06-03 22:26:00,3.77,7,Médio,Dificuldade para preparar alimentos,Preparo de alimentos,Simulação educacional
+16,2026-07-12,Rua Daniel de La Touche,10:10:00,2026-07-12 19:51:00,9.68,2,Médio,"Água saindo fraca, demora para encher o balde",Pressão baixa,Simulação educacional
+17,2026-05-10,Rua Daniel de La Touche,16:50:00,2026-05-11 01:00:00,8.17,2,Médio,Dificuldade para preparar alimentos,Preparo de alimentos,Simulação educacional
+18,2026-07-29,Rua Gustavo Barroso,14:40:00,2026-07-29 21:37:00,6.95,1,Baixo,"Água saindo fraca, demora para encher o balde",Pressão baixa,Simulação educacional
+19,2026-09-22,Rua do Ribeirão,20:20:00,2026-09-22 23:44:00,3.4,3,Baixo,Dificuldade para lavar roupas e limpar a casa,Atividades domésticas,Simulação educacional
+20,2026-05-11,Rua Gustavo Barroso,12:55:00,2026-05-11 15:44:00,2.82,3,Baixo,Reservatório secou antes da água voltar,,Simulação educacional
+21,2026-08-08,Rua Almirante Tamandaré,21:50:00,2026-08-09 15:34:00,17.73,7,Alto,Banhos adiados ou reduzidos,Higiene pessoal,Simulação educacional
+22,2026-07-05,Avenida Sarney Filho,18:40:00,2026-07-06 00:45:00,6.08,4,Médio,Precisou pegar água com vizinho,Armazenamento,Simulação educacional
+23,2026-06-22,Rua do Progresso,13:05:00,2026-06-22 19:01:00,5.93,3,Médio,Roupa acumulada sem poder lavar,Atividades domésticas,Simulação educacional
+24,2026-08-24,Rua do Ribeirão,22:05:00,2026-08-25 00:21:00,2.27,1,Baixo,Precisou pegar água com vizinho,Armazenamento,Simulação educacional
+25,2026-05-03,Rua do Progresso,06:35:00,2026-05-03 14:03:00,7.47,2,Médio,Atraso em tarefas domésticas como lavar louça,Atividades domésticas,Simulação educacional
+26,2026-07-18,Rua do Ribeirão,22:40:00,2026-07-19 07:06:00,,2,Médio,Pressão muito baixa no chuveiro,Pressão baixa,Simulação educacional
+27,2026-09-19,Rua do Progresso,17:35:00,2026-09-19 23:46:00,6.18,4,Médio,Roupa acumulada sem poder lavar,Atividades domésticas,Simulação educacional
+28,2026-04-17,Rua Boa Esperança,09:45:00,2026-04-17 18:24:00,8.65,6,Médio,Roupa acumulada sem poder lavar,Atividades domésticas,Simulação educacional
+29,2026-09-29,Rua Santa Júlia,16:15:00,2026-09-30 00:28:00,8.22,5,Médio,Reservatório secou antes da água voltar,Armazenamento,Simulação educacional
+30,2026-08-10,Rua Daniel de La Touche,08:50:00,2026-08-10 16:39:00,7.82,6,Médio,Atraso em tarefas domésticas como lavar louça,Atividades domésticas,Simulação educacional
+31,2026-08-26,Rua do Ribeirão,12:35:00,2026-08-26 16:40:00,4.08,2,Baixo,Atraso em tarefas domésticas como lavar louça,Atividades domésticas,Simulação educacional
+32,2026-07-20,Rua Daniel de La Touche,10:30:00,2026-07-21 01:36:00,15.1,2,Alto,Redução da pressão nas torneiras,Pressão baixa,Simulação educacional
+33,2026-04-26,Rua dos Eucaliptos,04:55:00,2026-04-26 16:53:00,11.97,3,Alto,Roupa acumulada sem poder lavar,Atividades domésticas,Simulação educacional
+34,2026-08-16,Rua Almirante Tamandaré,12:30:00,2026-08-16 21:24:00,8.9,6,Médio,Roupa acumulada sem poder lavar,Atividades domésticas,Simulação educacional
+35,2026-07-23,Rua Santa Júlia,19:40:00,2026-07-24 09:18:00,13.63,9,Alto,"Água saindo fraca, demora para encher o balde",Pressão baixa,Simulação educacional
+36,2026-05-31,Rua Daniel de La Touche,07:35:00,2026-05-31 15:02:00,7.45,5,Médio,Reservatório secou antes da água voltar,Armazenamento,Simulação educacional
+37,2026-07-07,Rua Almirante Tamandaré,00:30:00,2026-07-07 11:02:00,10.53,6,Alto,Dificuldade para preparar alimentos,Preparo de alimentos,Simulação educacional
+38,2026-08-21,Rua Santa Júlia,17:35:00,2026-08-21 20:38:00,3.05,7,Baixo,Roupa acumulada sem poder lavar,Atividades domésticas,Simulação educacional
+39,2026-08-27,Rua do Ribeirão,18:00:00,2026-08-27 20:29:00,2.48,1,Baixo,Dificuldade para lavar roupas e limpar a casa,Atividades domésticas,Simulação educacional
+40,2026-08-07,Rua Santa Júlia,21:40:00,2026-08-08 08:55:00,11.25,9,Alto,Roupa acumulada sem poder lavar,Atividades domésticas,Simulação educacional
+41,2026-04-18,Rua Gustavo Barroso,15:50:00,2026-04-19 02:36:00,10.77,4,Alto,Atraso em tarefas domésticas como lavar louça,Atividades domésticas,Simulação educacional
+42,2026-06-03,Rua Boa Esperança,15:00:00,2026-06-03 23:05:00,8.08,5,Médio,Higiene de crianças e idosos prejudicada,Higiene pessoal,Simulação educacional
+43,2026-08-12,Rua Almirante Tamandaré,09:20:00,2026-08-12 18:44:00,9.4,5,Médio,Dificuldade para lavar roupas e limpar a casa,Atividades domésticas,Simulação educacional
+44,2026-05-04,Rua Daniel de La Touche,17:20:00,2026-05-05 01:07:00,7.78,2,Médio,Atraso em tarefas domésticas como lavar louça,Atividades domésticas,Simulação educacional
+45,2026-08-23,Rua Boa Esperança,23:05:00,2026-08-24 05:21:00,6.27,6,Médio,Dificuldade para lavar roupas e limpar a casa,Atividades domésticas,Simulação educacional
+46,2026-04-18,  Rua Almirante Tamandaré ,20:25:00,2026-04-19 06:30:00,10.08,6,Alto,Redução da pressão nas torneiras,Pressão baixa,Simulação educacional
+47,2026-06-17,Rua Daniel de La Touche,16:50:00,2026-06-18 00:04:00,7.23,6,Médio,Dificuldade para preparar alimentos,Preparo de alimentos,Simulação educacional
+48,2026-04-27,Rua Almirante Tamandaré,21:10:00,2026-04-28 10:40:00,13.5,3,Alto,"Água saindo fraca, demora para encher o balde",Pressão baixa,Simulação educacional
+49,2026-06-09,Rua Primeiro de Maio,09:15:00,2026-06-09 16:37:00,7.37,3,Médio,Pressão muito baixa no chuveiro,Pressão baixa,Simulação educacional
+50,2026-08-08,Rua Santa Júlia,13:00:00,2026-08-08 19:36:00,6.6,8,Médio,"Água saindo fraca, demora para encher o balde",Pressão baixa,Simulação educacional
+51,2026-04-01,Rua Primeiro de Maio,09:10:00,2026-04-01 16:29:00,7.32,4,Médio,Dificuldade para lavar roupas e limpar a casa,Atividades domésticas,Simulação educacional
+52,2026-08-20,Rua Santa Júlia,18:40:00,2026-08-21 03:42:00,9.03,5,Médio,Precisou pegar água com vizinho,Armazenamento,Simulação educacional
+53,2026-05-09,Rua Boa Esperança,14:25:00,2026-05-09 22:55:00,8.5,3,Médio,Uso de água mineral para cozinhar,Preparo de alimentos,Simulação educacional
+54,2026-06-18,Rua do Progresso,10:00:00,2026-06-18 17:05:00,7.08,2,Médio,Redução da pressão nas torneiras,Pressão baixa,Simulação educacional
+55,2026-04-27,Rua do Progresso,10:40:00,2026-04-27 18:38:00,7.97,4,Médio,Precisou pegar água com vizinho,Armazenamento,Simulação educacional
+56,2026-05-10,Rua Gustavo Barroso,21:15:00,2026-05-11 08:29:00,11.23,2,Médio,Reservatório secou antes da água voltar,Armazenamento,Simulação educacional
+57,2026-05-16,Rua do Ribeirão,18:25:00,2026-05-17 00:46:00,6.35,4,Médio,Redução da pressão nas torneiras,Pressão baixa,Simulação educacional
+58,2026-06-03,Rua Santa Júlia,08:55:00,2026-06-03 18:14:00,9.32,5,Médio,Reservatório secou antes da água voltar,Armazenamento,Simulação educacional
+59,2026-05-22,Rua dos Eucaliptos,19:35:00,2026-05-23 05:51:00,10.27,4,Médio,Atraso em tarefas domésticas como lavar louça,Atividades domésticas,Simulação educacional
+60,2026-05-20,Rua Gustavo Barroso,11:20:00,2026-05-20 19:52:00,8.53,3,Médio,Dificuldade para preparar alimentos,Preparo de alimentos,Simulação educacional
+61,2026-07-12,Rua dos Eucaliptos,17:40:00,2026-07-13 04:08:00,10.47,3,Médio,Dificuldade para lavar roupas e limpar a casa,Atividades domésticas,Simulação educacional
+62,2026-05-16,Rua Santa Júlia,15:20:00,2026-05-17 03:55:00,12.58,9,Alto,Dificuldade para preparar alimentos,Preparo de alimentos,Simulação educacional
+63,2026-06-20,Rua Santa Júlia,11:40:00,2026-06-20 20:46:00,9.1,9,Alto,Roupa acumulada sem poder lavar,Atividades domésticas,Simulação educacional
+64,2026-09-29,Rua do Progresso,11:40:00,2026-09-29 14:57:00,3.28,5,Baixo,Redução da pressão nas torneiras,Pressão baixa,Simulação educacional
+65,2026-09-19,Rua Santa Júlia,07:30:00,2026-09-19 23:53:00,16.38,7,Alto,Higiene de crianças e idosos prejudicada,Higiene pessoal,Simulação educacional
+66,2026-05-02,Rua Daniel de La Touche,18:20:00,2026-05-03 10:33:00,16.22,5,Alto,Dificuldade para preparar alimentos,Preparo de alimentos,Simulação educacional
+67,2026-06-15,Rua Daniel de La Touche,14:15:00,2026-06-15 22:49:00,8.57,5,Médio,"Água saindo fraca, demora para encher o balde",Pressão baixa,Simulação educacional
+68,2026-09-05,Rua Boa Esperança,15:30:00,2026-09-06 04:43:00,13.22,2,Alto,Uso de água mineral para cozinhar,Preparo de alimentos,Simulação educacional
+69,2026-07-20,Rua Primeiro de Maio,19:45:00,2026-07-21 03:09:00,7.4,5,Médio,Dificuldade para preparar alimentos,Preparo de alimentos,Simulação educacional
+70,2026-05-25,Rua Santa Júlia,13:55:00,2026-05-25 21:58:00,8.05,5,Médio,Dificuldade para preparar alimentos,Preparo de alimentos,Simulação educacional
+71,2026-09-10,Rua Gustavo Barroso,16:05:00,2026-09-10 23:09:00,7.07,2,Médio,"Água saindo fraca, demora para encher o balde",Pressão baixa,Simulação educacional
+72,2026-05-21,Rua Almirante Tamandaré,06:00:00,2026-05-21 21:11:00,15.18,6,Alto,Banhos adiados ou reduzidos,Higiene pessoal,Simulação educacional
+73,2026-07-26,Rua Boa Esperança,11:50:00,2026-07-26 22:08:00,10.3,5,Alto,Banhos adiados ou reduzidos,Higiene pessoal,Simulação educacional
+74,2026-05-08,Rua do Progresso,17:00:00,2026-05-09 02:05:00,9.08,1,Médio,"Água saindo fraca, demora para encher o balde",Pressão baixa,Simulação educacional
+75,2026-05-16,Rua Daniel de La Touche,19:55:00,2026-05-16 22:36:00,2.68,2,Baixo,Banhos adiados ou reduzidos,Higiene pessoal,Simulação educacional
+76,2026-07-26,Rua Primeiro de Maio,06:35:00,2026-07-26 17:56:00,11.35,6,Alto,Impossibilidade de manter a higiene pessoal e da casa,Higiene pessoal,Simulação educacional
+77,2026-09-04,Rua Daniel de La Touche,19:40:00,2026-09-05 04:46:00,9.1,6,Médio,Uso de água mineral para cozinhar,Preparo de alimentos,Simulação educacional
+78,2026-07-31,Rua Gustavo Barroso,12:15:00,2026-07-31 17:44:00,5.48,3,Baixo,Redução da pressão nas torneiras,,Simulação educacional
+79,2026-08-03,Rua Daniel de La Touche,16:20:00,2026-08-04 01:27:00,9.12,4,Médio,Dificuldade para lavar roupas e limpar a casa,Atividades domésticas,Simulação educacional
+80,2026-06-21,Rua Santa Júlia,20:05:00,2026-06-22 01:50:00,5.75,6,Médio,Uso de água mineral para cozinhar,Preparo de alimentos,Simulação educacional
+81,2026-09-28,Rua dos Eucaliptos,08:30:00,2026-09-28 17:00:00,8.5,7,Médio,Uso de água mineral para cozinhar,Preparo de alimentos,Simulação educacional
+82,2026-05-23,Rua do Progresso,19:30:00,2026-05-24 04:51:00,9.35,5,Médio,Reservatório secou antes da água voltar,Armazenamento,Simulação educacional
+83,2026-08-26,Rua do Progresso,10:00:00,2026-08-26 18:54:00,8.9,3,Médio,Pressão muito baixa no chuveiro,Pressão baixa,Simulação educacional
+84,2026-08-16,Rua do Ribeirão,18:40:00,2026-08-17 01:44:00,7.07,2,Médio,Refeições atrasadas por falta de água,Preparo de alimentos,Simulação educacional
+85,2026-07-21,Rua dos Eucaliptos,13:30:00,2026-07-21 20:07:00,6.62,6,Médio,Pressão muito baixa no chuveiro,Pressão baixa,Simulação educacional
+86,2026-05-03,Rua Santa Júlia,23:40:00,2026-05-04 11:03:00,11.38,8,Alto,Higiene de crianças e idosos prejudicada,Higiene pessoal,Simulação educacional
+87,2026-04-07,Rua Santa Júlia,05:30:00,2026-04-07 19:29:00,13.98,8,Alto,Dificuldade para lavar roupas e limpar a casa,Atividades domésticas,Simulação educacional
+88,2026-07-07,Rua dos Eucaliptos,09:35:00,2026-07-07 19:50:00,10.25,6,Alto,Refeições atrasadas por falta de água,Preparo de alimentos,Simulação educacional
+89,2026-06-04,Rua Santa Júlia,19:35:00,2026-06-05 04:04:00,8.48,9,Alto,Dificuldade para lavar roupas e limpar a casa,Atividades domésticas,Simulação educacional
+90,2026-05-28,  Rua Santa Júlia ,17:50:00,2026-05-29 06:17:00,12.45,5,Alto,Reservatório secou antes da água voltar,Armazenamento,Simulação educacional
+91,2026-04-06,Rua Santa Júlia,16:15:00,2026-04-07 03:07:00,10.87,5,Alto,Banhos adiados ou reduzidos,Higiene pessoal,Simulação educacional
+92,2026-07-29,Rua Santa Júlia,17:25:00,2026-07-30 07:36:00,14.18,9,Alto,Precisou pegar água com vizinho,Armazenamento,Simulação educacional
+93,2026-04-30,Avenida Sarney Filho,19:10:00,2026-04-30 21:47:00,2.62,1,Baixo,Impossibilidade de manter a higiene pessoal e da casa,Higiene pessoal,Simulação educacional
+94,2026-08-26,Rua dos Eucaliptos,17:30:00,2026-08-27 01:39:00,8.15,4,Médio,Atraso em tarefas domésticas como lavar louça,Atividades domésticas,Simulação educacional
+95,2026-09-08,Rua do Ribeirão,08:55:00,2026-09-08 13:27:00,4.53,5,Médio,Redução da pressão nas torneiras,Pressão baixa,Simulação educacional
+96,2026-04-11,Rua Primeiro de Maio,10:30:00,2026-04-11 16:08:00,5.63,2,Baixo,Impossibilidade de manter a higiene pessoal e da casa,Higiene pessoal,Simulação educacional
+97,2026-04-04,Rua Santa Júlia,20:35:00,2026-04-05 11:01:00,14.43,7,Alto,Impossibilidade de manter a higiene pessoal e da casa,Higiene pessoal,Simulação educacional
+98,2026-09-29,Rua do Ribeirão,07:10:00,2026-09-29 13:08:00,5.97,3,Médio,Higiene de crianças e idosos prejudicada,Higiene pessoal,Simulação educacional
+99,2026-08-02,Rua Boa Esperança,12:55:00,2026-08-02 23:20:00,,4,Médio,Reservatório secou antes da água voltar,Armazenamento,Simulação educacional
+100,2026-06-11,Rua do Ribeirão,20:15:00,2026-06-12 01:08:00,4.88,5,Médio,Impossibilidade de manter a higiene pessoal e da casa,Higiene pessoal,Simulação educacional
+101,2026-06-26,Rua Almirante Tamandaré,02:25:00,2026-06-26 07:16:00,4.85,4,Baixo,Refeições atrasadas por falta de água,Preparo de alimentos,Simulação educacional
+102,2026-06-27,Rua Primeiro de Maio,08:45:00,2026-06-27 17:00:00,8.25,4,Médio,Higiene de crianças e idosos prejudicada,Higiene pessoal,Simulação educacional
+103,2026-05-19,Rua dos Eucaliptos,05:55:00,2026-05-19 14:01:00,8.1,7,Médio,Redução da pressão nas torneiras,Pressão baixa,Simulação educacional
+104,2026-07-31,Rua Daniel de La Touche,16:35:00,2026-07-31 22:39:00,6.07,2,Baixo,Roupa acumulada sem poder lavar,Atividades domésticas,Simulação educacional
+105,2026-07-13,Rua Primeiro de Maio,17:20:00,2026-07-13 23:26:00,6.1,4,Médio,Dificuldade para preparar alimentos,Preparo de alimentos,Simulação educacional
+106,2026-06-28,Rua Boa Esperança,11:55:00,2026-06-28 23:27:00,11.53,4,Alto,Pressão muito baixa no chuveiro,Pressão baixa,Simulação educacional
+107,2026-06-18,Rua Primeiro de Maio,08:05:00,2026-06-18 19:18:00,11.22,4,Alto,Atraso em tarefas domésticas como lavar louça,Atividades domésticas,Simulação educacional
+108,2026-09-24,Rua do Ribeirão,07:15:00,2026-09-24 13:02:00,5.78,3,Baixo,Redução da pressão nas torneiras,Pressão baixa,Simulação educacional
+109,2026-08-31,Rua Gustavo Barroso,09:05:00,2026-08-31 15:54:00,6.82,3,Médio,Roupa acumulada sem poder lavar,Atividades domésticas,Simulação educacional
+110,2026-06-17,Rua Santa Júlia,00:40:00,2026-06-17 10:53:00,10.22,5,Alto,Precisou pegar água com vizinho,Armazenamento,Simulação educacional
+111,2026-06-14,Rua Primeiro de Maio,17:10:00,2026-06-14 21:40:00,4.5,5,Médio,Roupa acumulada sem poder lavar,Atividades domésticas,Simulação educacional
+112,2026-08-25,Rua Daniel de La Touche,09:35:00,2026-08-25 18:18:00,8.72,3,Médio,"Caixa d'água esvaziada, rotina familiar interrompida",Armazenamento,Simulação educacional
+113,2026-08-01,Rua dos Eucaliptos,06:05:00,2026-08-01 18:16:00,12.18,3,Alto,Higiene de crianças e idosos prejudicada,Higiene pessoal,Simulação educacional
+114,2026-04-14,Rua do Progresso,07:45:00,2026-04-14 18:43:00,10.97,1,Médio,Reservatório secou antes da água voltar,Armazenamento,Simulação educacional
+115,2026-08-21,Rua Boa Esperança,18:45:00,2026-08-22 01:49:00,7.07,6,Médio,Atraso em tarefas domésticas como lavar louça,Atividades domésticas,Simulação educacional
+116,2026-07-07,Rua Almirante Tamandaré,12:35:00,2026-07-07 23:27:00,10.87,7,Alto,"Caixa d'água esvaziada, rotina familiar interrompida",Armazenamento,Simulação educacional
+117,2026-08-24,Avenida Sarney Filho,16:45:00,2026-08-24 20:18:00,3.55,1,Baixo,Reservatório secou antes da água voltar,Armazenamento,Simulação educacional
+118,2026-09-08,Rua Santa Júlia,08:50:00,2026-09-08 14:54:00,6.07,6,Médio,Roupa acumulada sem poder lavar,Atividades domésticas,Simulação educacional
+119,2026-05-11,Rua Primeiro de Maio,00:35:00,2026-05-11 09:57:00,9.37,5,Médio,Uso de água mineral para cozinhar,Preparo de alimentos,Simulação educacional
+120,2026-06-13,Rua Gustavo Barroso,18:55:00,2026-06-14 05:43:00,10.8,1,Médio,Pressão muito baixa no chuveiro,Pressão baixa,Simulação educacional
+121,2026-09-08,Rua Daniel de La Touche,15:15:00,2026-09-09 02:44:00,11.48,6,Alto,Roupa acumulada sem poder lavar,Atividades domésticas,Simulação educacional
+122,2026-06-08,Rua Santa Júlia,19:05:00,2026-06-09 02:07:00,7.03,7,Médio,Higiene de crianças e idosos prejudicada,Higiene pessoal,Simulação educacional
+123,2026-06-13,Rua Primeiro de Maio,11:35:00,2026-06-14 00:24:00,12.82,5,Alto,Precisou pegar água com vizinho,Armazenamento,Simulação educacional
+124,2026-08-17,Rua Boa Esperança,13:05:00,2026-08-17 16:45:00,3.67,5,Baixo,Redução da pressão nas torneiras,Pressão baixa,Simulação educacional
+125,2026-06-04,Avenida Sarney Filho,02:15:00,2026-06-04 06:40:00,4.42,4,Baixo,Banhos adiados ou reduzidos,Higiene pessoal,Simulação educacional
+126,2026-09-20,Rua Santa Júlia,19:45:00,2026-09-21 17:22:00,21.62,6,Alto,Dificuldade para preparar alimentos,Preparo de alimentos,Simulação educacional
+127,2026-07-23,Avenida Sarney Filho,21:10:00,2026-07-23 23:23:00,2.22,3,Baixo,Impossibilidade de manter a higiene pessoal e da casa,Higiene pessoal,Simulação educacional
+128,2026-04-24,Rua dos Eucaliptos,12:30:00,2026-04-24 19:53:00,7.38,3,Médio,"Caixa d'água esvaziada, rotina familiar interrompida",Armazenamento,Simulação educacional
+129,2026-07-15,Rua Primeiro de Maio,17:20:00,2026-07-16 00:05:00,6.75,5,Médio,Redução da pressão nas torneiras,Pressão baixa,Simulação educacional
+130,2026-04-10,Rua Almirante Tamandaré,12:25:00,2026-04-10 20:27:00,8.03,3,Médio,"Caixa d'água esvaziada, rotina familiar interrompida",Armazenamento,Simulação educacional
+131,2026-08-10,Rua Primeiro de Maio,19:00:00,2026-08-10 21:37:00,2.62,6,Baixo,Uso de água mineral para cozinhar,Preparo de alimentos,Simulação educacional
+132,2026-05-19,Rua do Ribeirão,13:45:00,2026-05-19 19:18:00,5.55,4,Médio,"Água saindo fraca, demora para encher o balde",Pressão baixa,Simulação educacional
+133,2026-06-08,Rua Daniel de La Touche,14:20:00,2026-06-08 19:31:00,5.18,5,Médio,Atraso em tarefas domésticas como lavar louça,Atividades domésticas,Simulação educacional
+134,2026-09-03,Rua Santa Júlia,19:55:00,2026-09-04 08:13:00,12.3,9,Alto,Dificuldade para lavar roupas e limpar a casa,Atividades domésticas,Simulação educacional
+135,2026-04-24,  Rua Daniel de La Touche ,08:05:00,2026-04-24 13:45:00,5.67,2,Baixo,Banhos adiados ou reduzidos,Higiene pessoal,Simulação educacional
+136,2026-08-06,Rua Daniel de La Touche,21:20:00,2026-08-07 11:24:00,14.07,4,Alto,Refeições atrasadas por falta de água,Preparo de alimentos,Simulação educacional
+137,2026-07-30,Rua Santa Júlia,08:40:00,2026-07-30 16:11:00,7.52,6,Médio,Precisou pegar água com vizinho,Armazenamento,Simulação educacional
+138,2026-05-05,Rua do Ribeirão,20:20:00,2026-05-06 01:01:00,4.68,4,Baixo,Dificuldade para preparar alimentos,Preparo de alimentos,Simulação educacional
+139,2026-06-08,Rua Primeiro de Maio,19:20:00,2026-06-09 03:52:00,8.53,6,Médio,Higiene de crianças e idosos prejudicada,Higiene pessoal,Simulação educacional
+140,2026-08-04,Rua Boa Esperança,20:35:00,2026-08-05 00:44:00,4.15,4,Baixo,Dificuldade para preparar alimentos,Preparo de alimentos,Simulação educacional
+141,2026-07-06,Rua Gustavo Barroso,12:25:00,2026-07-06 19:10:00,6.75,2,Médio,Banhos adiados ou reduzidos,Higiene pessoal,Simulação educacional
+142,2026-07-15,Rua Daniel de La Touche,03:55:00,2026-07-15 17:09:00,13.23,5,Alto,Dificuldade para preparar alimentos,Preparo de alimentos,Simulação educacional
+143,2026-09-14,Avenida Sarney Filho,23:35:00,2026-09-15 00:56:00,1.35,1,Baixo,Higiene de crianças e idosos prejudicada,,Simulação educacional
+144,2026-06-24,Rua Santa Júlia,20:35:00,2026-06-25 07:47:00,11.2,8,Alto,Roupa acumulada sem poder lavar,Atividades domésticas,Simulação educacional
+145,2026-07-14,Rua Santa Júlia,20:10:00,2026-07-15 07:39:00,11.48,7,Alto,Dificuldade para preparar alimentos,Preparo de alimentos,Simulação educacional
+146,2026-07-11,Rua Gustavo Barroso,17:25:00,2026-07-12 04:18:00,10.88,5,Alto,Refeições atrasadas por falta de água,Preparo de alimentos,Simulação educacional
+147,2026-09-08,Rua Gustavo Barroso,18:35:00,2026-09-08 21:49:00,3.23,1,Baixo,Banhos adiados ou reduzidos,Higiene pessoal,Simulação educacional
+148,2026-09-09,Avenida Sarney Filho,17:20:00,2026-09-09 19:05:00,1.75,1,Baixo,Uso de água mineral para cozinhar,Preparo de alimentos,Simulação educacional
+149,2026-09-10,Rua Daniel de La Touche,18:05:00,2026-09-11 04:39:00,10.57,4,Médio,Reservatório secou antes da água voltar,Armazenamento,Simulação educacional
+150,2026-06-23,Rua dos Eucaliptos,19:20:00,2026-06-24 05:29:00,10.15,6,Alto,Atraso em tarefas domésticas como lavar louça,Atividades domésticas,Simulação educacional
+151,2026-07-15,Rua Santa Júlia,15:10:00,2026-07-16 02:37:00,11.45,5,Alto,Impossibilidade de manter a higiene pessoal e da casa,Higiene pessoal,Simulação educacional
+152,2026-09-06,Rua do Progresso,17:35:00,2026-09-07 02:55:00,9.33,2,Médio,Atraso em tarefas domésticas como lavar louça,Atividades domésticas,Simulação educacional
+153,2026-06-05,Rua Santa Júlia,12:50:00,2026-06-05 20:45:00,7.92,8,Alto,Precisou pegar água com vizinho,Armazenamento,Simulação educacional
+154,2026-08-18,Rua do Progresso,07:35:00,2026-08-18 13:52:00,6.28,5,Médio,Refeições atrasadas por falta de água,Preparo de alimentos,Simulação educacional
+155,2026-09-24,Rua Almirante Tamandaré,08:20:00,2026-09-24 19:10:00,10.83,6,Alto,Reservatório secou antes da água voltar,Armazenamento,Simulação educacional
+156,2026-05-31,Rua Boa Esperança,10:25:00,2026-05-31 18:49:00,8.4,4,Médio,Atraso em tarefas domésticas como lavar louça,Atividades domésticas,Simulação educacional
+157,2026-07-11,Rua Gustavo Barroso,08:45:00,2026-07-11 22:14:00,13.48,1,Alto,Precisou pegar água com vizinho,Armazenamento,Simulação educacional
+158,2026-08-06,Rua do Ribeirão,19:20:00,2026-08-07 01:46:00,6.43,2,Baixo,Impossibilidade de manter a higiene pessoal e da casa,Higiene pessoal,Simulação educacional
+159,2026-05-27,Rua Almirante Tamandaré,16:45:00,2026-05-27 22:23:00,5.63,4,Médio,Higiene de crianças e idosos prejudicada,Higiene pessoal,Simulação educacional
+160,2026-09-13,Rua Santa Júlia,03:35:00,2026-09-13 19:22:00,15.78,7,Alto,"Água saindo fraca, demora para encher o balde",Pressão baixa,Simulação educacional
+161,2026-06-15,Rua Almirante Tamandaré,09:30:00,2026-06-15 15:53:00,6.38,4,Médio,Pressão muito baixa no chuveiro,Pressão baixa,Simulação educacional
+162,2026-08-14,Rua Gustavo Barroso,13:20:00,2026-08-14 21:25:00,8.08,3,Médio,"Caixa d'água esvaziada, rotina familiar interrompida",Armazenamento,Simulação educacional
+163,2026-06-15,Rua do Ribeirão,18:25:00,2026-06-16 02:22:00,7.95,4,Médio,Reservatório secou antes da água voltar,Armazenamento,Simulação educacional
+164,2026-05-28,Rua Primeiro de Maio,20:55:00,2026-05-29 01:22:00,4.45,5,Baixo,Precisou pegar água com vizinho,Armazenamento,Simulação educacional
+165,2026-07-03,Rua Santa Júlia,05:30:00,2026-07-03 19:40:00,14.17,9,Alto,Dificuldade para lavar roupas e limpar a casa,Atividades domésticas,Simulação educacional
+166,2026-09-20,Rua Boa Esperança,18:20:00,2026-09-21 05:54:00,,4,Alto,Roupa acumulada sem poder lavar,Atividades domésticas,Simulação educacional
+167,2026-07-30,Rua dos Eucaliptos,02:40:00,2026-07-30 14:30:00,11.83,7,Alto,Roupa acumulada sem poder lavar,Atividades domésticas,Simulação educacional
+168,2026-09-10,Rua dos Eucaliptos,19:55:00,2026-09-11 11:11:00,15.27,6,Alto,Roupa acumulada sem poder lavar,Atividades domésticas,Simulação educacional
+169,2026-04-10,Rua Santa Júlia,09:35:00,2026-04-10 19:09:00,9.57,6,Alto,Reservatório secou antes da água voltar,Armazenamento,Simulação educacional
+170,2026-07-09,Rua do Progresso,12:50:00,2026-07-09 17:03:00,4.22,5,Baixo,Dificuldade para preparar alimentos,Preparo de alimentos,Simulação educacional
+171,2026-05-10,Rua Santa Júlia,20:50:00,2026-05-11 06:45:00,9.92,8,Alto,Impossibilidade de manter a higiene pessoal e da casa,Higiene pessoal,Simulação educacional
+172,2026-04-09,Rua Daniel de La Touche,17:15:00,2026-04-09 23:17:00,6.03,3,Médio,Reservatório secou antes da água voltar,Armazenamento,Simulação educacional
+173,2026-09-23,Rua dos Eucaliptos,10:50:00,2026-09-23 19:47:00,8.95,6,Médio,Uso de água mineral para cozinhar,Preparo de alimentos,Simulação educacional
+174,2026-07-26,Rua Primeiro de Maio,05:15:00,2026-07-26 15:24:00,10.15,6,Alto,Reservatório secou antes da água voltar,Armazenamento,Simulação educacional
+175,2026-06-25,Rua do Ribeirão,08:10:00,2026-06-25 14:11:00,6.02,2,Baixo,Atraso em tarefas domésticas como lavar louça,Atividades domésticas,Simulação educacional
+176,2026-05-24,Rua dos Eucaliptos,15:15:00,2026-05-25 05:54:00,14.65,4,Alto,Redução da pressão nas torneiras,Pressão baixa,Simulação educacional
+177,2026-04-01,Avenida Sarney Filho,08:10:00,2026-04-01 11:47:00,3.62,4,Baixo,Roupa acumulada sem poder lavar,Atividades domésticas,Simulação educacional
+178,2026-04-29,Rua Santa Júlia,17:00:00,2026-04-30 09:01:00,16.02,7,Alto,"Água saindo fraca, demora para encher o balde",Pressão baixa,Simulação educacional
+179,2026-08-29,  Rua Almirante Tamandaré ,09:10:00,2026-08-29 20:50:00,11.67,4,Alto,Redução da pressão nas torneiras,Pressão baixa,Simulação educacional
+180,2026-04-30,Rua Daniel de La Touche,18:35:00,2026-05-01 12:38:00,18.05,4,Alto,Banhos adiados ou reduzidos,Higiene pessoal,Simulação educacional
+181,2026-07-25,Rua Santa Júlia,13:45:00,2026-07-26 05:26:00,15.68,9,Alto,Dificuldade para preparar alimentos,Preparo de alimentos,Simulação educacional
+182,2026-04-08,Rua Gustavo Barroso,04:35:00,2026-04-08 08:43:00,4.13,4,Baixo,Pressão muito baixa no chuveiro,Pressão baixa,Simulação educacional
+183,2026-09-30,Rua do Progresso,21:05:00,2026-10-01 00:38:00,3.55,3,Baixo,Banhos adiados ou reduzidos,Higiene pessoal,Simulação educacional
+184,2026-05-03,Rua Boa Esperança,08:50:00,2026-05-03 20:35:00,11.75,4,Alto,Dificuldade para preparar alimentos,Preparo de alimentos,Simulação educacional
+185,2026-08-14,Rua Boa Esperança,09:40:00,2026-08-14 16:38:00,6.97,2,Médio,"Água saindo fraca, demora para encher o balde",Pressão baixa,Simulação educacional
+186,2026-09-15,Rua Primeiro de Maio,17:40:00,2026-09-16 01:57:00,8.28,3,Médio,Uso de água mineral para cozinhar,Preparo de alimentos,Simulação educacional
+187,2026-07-15,Rua dos Eucaliptos,09:35:00,2026-07-15 20:18:00,10.72,3,Médio,Refeições atrasadas por falta de água,Preparo de alimentos,Simulação educacional
+188,2026-09-18,Rua Primeiro de Maio,08:10:00,2026-09-18 14:29:00,6.32,5,Médio,Roupa acumulada sem poder lavar,Atividades domésticas,Simulação educacional
+189,2026-04-24,Rua do Ribeirão,11:55:00,2026-04-24 15:27:00,3.53,2,Baixo,Higiene de crianças e idosos prejudicada,Higiene pessoal,Simulação educacional
+190,2026-08-22,Rua Santa Júlia,14:50:00,2026-08-22 22:22:00,7.53,7,Médio,"Caixa d'água esvaziada, rotina familiar interrompida",Armazenamento,Simulação educacional
+191,2026-04-14,Rua dos Eucaliptos,22:45:00,2026-04-15 06:31:00,7.77,3,Médio,Banhos adiados ou reduzidos,Higiene pessoal,Simulação educacional
+192,2026-05-10,Rua Gustavo Barroso,17:15:00,2026-05-11 04:19:00,11.07,3,Médio,Pressão muito baixa no chuveiro,Pressão baixa,Simulação educacional
+193,2026-04-30,Rua Almirante Tamandaré,18:45:00,2026-05-01 05:18:00,10.55,6,Alto,Redução da pressão nas torneiras,Pressão baixa,Simulação educacional
+194,2026-09-05,Rua Santa Júlia,17:40:00,2026-09-06 02:14:00,8.57,7,Médio,Dificuldade para lavar roupas e limpar a casa,Atividades domésticas,Simulação educacional
+195,2026-09-27,Rua dos Eucaliptos,18:25:00,2026-09-28 06:58:00,12.55,4,Alto,Precisou pegar água com vizinho,Armazenamento,Simulação educacional
+196,2026-09-16,Rua do Ribeirão,11:10:00,2026-09-16 17:25:00,6.25,1,Baixo,Atraso em tarefas domésticas como lavar louça,Atividades domésticas,Simulação educacional
+197,2026-05-26,Rua dos Eucaliptos,10:35:00,2026-05-26 16:57:00,6.37,5,Médio,Refeições atrasadas por falta de água,Preparo de alimentos,Simulação educacional
+198,2026-08-24,Rua Santa Júlia,15:00:00,2026-08-25 02:05:00,11.08,9,Alto,Roupa acumulada sem poder lavar,Atividades domésticas,Simulação educacional
+199,2026-06-09,Rua Daniel de La Touche,11:30:00,2026-06-09 20:30:00,9.0,5,Médio,Uso de água mineral para cozinhar,Preparo de alimentos,Simulação educacional
+200,2026-08-10,Rua Santa Júlia,06:30:00,2026-08-10 12:40:00,6.17,9,Médio,Dificuldade para preparar alimentos,Preparo de alimentos,Simulação educacional
+201,2026-06-18,Avenida Sarney Filho,03:30:00,2026-06-18 07:36:00,4.1,1,Baixo,Dificuldade para lavar roupas e limpar a casa,Atividades domésticas,Simulação educacional
+202,2026-05-25,Rua Almirante Tamandaré,19:20:00,2026-05-26 07:06:00,11.77,3,Alto,Atraso em tarefas domésticas como lavar louça,Atividades domésticas,Simulação educacional
+203,2026-07-20,Rua Boa Esperança,07:30:00,2026-07-20 18:08:00,10.63,3,Médio,Higiene de crianças e idosos prejudicada,Higiene pessoal,Simulação educacional
+204,2026-06-30,Rua Santa Júlia,05:55:00,2026-06-30 20:25:00,14.5,5,Alto,Uso de água mineral para cozinhar,Preparo de alimentos,Simulação educacional
+205,2026-06-20,Rua dos Eucaliptos,15:45:00,2026-06-20 23:20:00,7.58,6,Médio,Refeições atrasadas por falta de água,Preparo de alimentos,Simulação educacional
+206,2026-04-06,Rua do Ribeirão,22:10:00,2026-04-07 01:30:00,3.33,5,Baixo,Dificuldade para preparar alimentos,,Simulação educacional
+207,2026-07-02,Rua Almirante Tamandaré,05:05:00,2026-07-02 16:41:00,11.6,7,Alto,Uso de água mineral para cozinhar,Preparo de alimentos,Simulação educacional
+208,2026-07-11,Rua dos Eucaliptos,20:55:00,2026-07-12 10:33:00,13.63,5,Alto,"Água saindo fraca, demora para encher o balde",Pressão baixa,Simulação educacional
+209,2026-08-09,Rua Daniel de La Touche,16:40:00,2026-08-10 06:01:00,13.35,4,Alto,Dificuldade para preparar alimentos,Preparo de alimentos,Simulação educacional
+210,2026-05-08,Rua Almirante Tamandaré,08:10:00,2026-05-09 07:27:00,23.28,4,Alto,Higiene de crianças e idosos prejudicada,Higiene pessoal,Simulação educacional
+211,2026-04-20,Rua Daniel de La Touche,07:50:00,2026-04-20 18:34:00,10.73,6,Alto,Pressão muito baixa no chuveiro,Pressão baixa,Simulação educacional
+212,2026-09-22,Rua Primeiro de Maio,21:45:00,2026-09-23 07:05:00,9.33,6,Alto,Dificuldade para preparar alimentos,Preparo de alimentos,Simulação educacional
+213,2026-06-20,Rua Daniel de La Touche,07:05:00,2026-06-20 21:55:00,14.83,4,Alto,Redução da pressão nas torneiras,Pressão baixa,Simulação educacional
+214,2026-04-15,Rua dos Eucaliptos,10:05:00,2026-04-15 21:22:00,11.28,6,Alto,Dificuldade para lavar roupas e limpar a casa,Atividades domésticas,Simulação educacional
+215,2026-06-13,Rua Boa Esperança,05:05:00,2026-06-13 14:36:00,9.52,6,Alto,Dificuldade para preparar alimentos,Preparo de alimentos,Simulação educacional
+216,2026-08-20,Rua do Progresso,22:55:00,2026-08-21 06:18:00,7.38,4,Médio,Precisou pegar água com vizinho,Armazenamento,Simulação educacional
+217,2026-09-14,Rua Daniel de La Touche,07:45:00,2026-09-14 13:55:00,6.17,3,Médio,"Caixa d'água esvaziada, rotina familiar interrompida",Armazenamento,Simulação educacional
+218,2026-04-27,Avenida Sarney Filho,19:25:00,2026-04-27 22:41:00,3.27,1,Baixo,Banhos adiados ou reduzidos,Higiene pessoal,Simulação educacional
+219,2026-04-11,Avenida Sarney Filho,08:35:00,2026-04-11 14:18:00,5.72,4,Médio,Banhos adiados ou reduzidos,Higiene pessoal,Simulação educacional
+220,2026-07-03,Rua dos Eucaliptos,10:20:00,2026-07-03 19:48:00,9.47,5,Médio,"Água saindo fraca, demora para encher o balde",Pressão baixa,Simulação educacional
+221,2026-09-09,Rua dos Eucaliptos,16:05:00,2026-09-10 08:42:00,16.62,7,Alto,Pressão muito baixa no chuveiro,Pressão baixa,Simulação educacional
+222,2026-06-04,  Avenida Sarney Filho ,18:50:00,2026-06-04 19:50:00,1.0,4,Baixo,"Caixa d'água esvaziada, rotina familiar interrompida",Armazenamento,Simulação educacional
+223,2026-04-21,Rua do Progresso,15:10:00,2026-04-21 22:24:00,7.23,3,Médio,Precisou pegar água com vizinho,Armazenamento,Simulação educacional
+224,2026-09-17,Rua Primeiro de Maio,10:45:00,2026-09-17 13:13:00,2.47,2,Baixo,Refeições atrasadas por falta de água,Preparo de alimentos,Simulação educacional
+225,2026-09-12,Rua Primeiro de Maio,19:10:00,2026-09-13 03:17:00,8.12,6,Médio,Atraso em tarefas domésticas como lavar louça,Atividades domésticas,Simulação educacional
+226,2026-07-18,Rua dos Eucaliptos,13:00:00,2026-07-19 04:29:00,15.48,4,Alto,"Caixa d'água esvaziada, rotina familiar interrompida",Armazenamento,Simulação educacional
+227,2026-08-03,Rua Santa Júlia,07:10:00,2026-08-03 17:54:00,10.73,7,Alto,"Água saindo fraca, demora para encher o balde",Pressão baixa,Simulação educacional
+228,2026-08-08,Rua do Progresso,19:55:00,2026-08-09 02:15:00,6.33,1,Baixo,Higiene de crianças e idosos prejudicada,Higiene pessoal,Simulação educacional
+229,2026-05-04,Rua Santa Júlia,15:10:00,2026-05-04 22:57:00,7.78,9,Alto,"Água saindo fraca, demora para encher o balde",Pressão baixa,Simulação educacional
+230,2026-07-22,Rua Primeiro de Maio,03:25:00,2026-07-22 11:37:00,8.2,3,Médio,Precisou pegar água com vizinho,Armazenamento,Simulação educacional
+231,2026-06-12,Rua Almirante Tamandaré,18:35:00,2026-06-13 01:49:00,7.23,4,Médio,Refeições atrasadas por falta de água,Preparo de alimentos,Simulação educacional
+232,2026-05-20,Avenida Sarney Filho,10:45:00,2026-05-20 14:39:00,3.9,3,Baixo,Pressão muito baixa no chuveiro,Pressão baixa,Simulação educacional
+233,2026-08-07,Rua Gustavo Barroso,14:10:00,2026-08-07 20:29:00,6.32,5,Médio,Dificuldade para lavar roupas e limpar a casa,Atividades domésticas,Simulação educacional
+234,2026-04-14,Rua Boa Esperança,16:25:00,2026-04-14 22:12:00,5.78,2,Baixo,Redução da pressão nas torneiras,Pressão baixa,Simulação educacional
+235,2026-05-02,Rua Almirante Tamandaré,09:10:00,2026-05-03 05:16:00,20.1,7,Alto,Dificuldade para lavar roupas e limpar a casa,Atividades domésticas,Simulação educacional
+236,2026-04-24,Rua Gustavo Barroso,22:15:00,2026-04-25 05:58:00,7.72,3,Médio,"Caixa d'água esvaziada, rotina familiar interrompida",Armazenamento,Simulação educacional
+237,2026-04-14,Rua Almirante Tamandaré,10:25:00,2026-04-14 13:08:00,2.72,3,Baixo,Uso de água mineral para cozinhar,Preparo de alimentos,Simulação educacional
+238,2026-06-21,Rua Primeiro de Maio,21:55:00,2026-06-22 07:41:00,9.77,3,Médio,Dificuldade para lavar roupas e limpar a casa,Atividades domésticas,Simulação educacional
+239,2026-07-30,Rua do Ribeirão,17:10:00,2026-07-30 21:06:00,3.93,4,Baixo,Uso de água mineral para cozinhar,Preparo de alimentos,Simulação educacional
+240,2026-04-21,Rua Gustavo Barroso,01:15:00,2026-04-21 09:30:00,8.25,5,Médio,Precisou pegar água com vizinho,Armazenamento,Simulação educacional
+241,2026-08-14,Rua Almirante Tamandaré,11:20:00,2026-08-14 18:22:00,,3,Médio,Dificuldade para lavar roupas e limpar a casa,Atividades domésticas,Simulação educacional
+242,2026-09-11,Rua Santa Júlia,19:35:00,2026-09-12 05:39:00,10.07,8,Alto,Banhos adiados ou reduzidos,Higiene pessoal,Simulação educacional
+243,2026-09-09,Rua Primeiro de Maio,13:15:00,2026-09-09 21:01:00,7.77,4,Médio,Dificuldade para preparar alimentos,Preparo de alimentos,Simulação educacional
+244,2026-06-30,Rua Almirante Tamandaré,08:30:00,2026-06-30 21:20:00,12.83,3,Alto,Impossibilidade de manter a higiene pessoal e da casa,Higiene pessoal,Simulação educacional
+245,2026-04-18,Rua Daniel de La Touche,22:40:00,2026-04-19 06:11:00,7.52,6,Médio,Impossibilidade de manter a higiene pessoal e da casa,Higiene pessoal,Simulação educacional
+246,2026-07-30,Avenida Sarney Filho,03:30:00,2026-07-30 06:38:00,3.13,2,Baixo,Pressão muito baixa no chuveiro,Pressão baixa,Simulação educacional
+247,2026-04-18,Rua Primeiro de Maio,10:55:00,2026-04-18 19:02:00,8.12,2,Médio,Redução da pressão nas torneiras,Pressão baixa,Simulação educacional
+248,2026-06-25,Rua Boa Esperança,06:25:00,2026-06-25 12:11:00,5.77,3,Baixo,Redução da pressão nas torneiras,Pressão baixa,Simulação educacional
+249,2026-07-28,Rua Primeiro de Maio,23:35:00,2026-07-29 10:30:00,10.92,3,Médio,Dificuldade para lavar roupas e limpar a casa,Atividades domésticas,Simulação educacional
+250,2026-04-10,Rua do Ribeirão,09:00:00,2026-04-10 15:17:00,6.28,1,Baixo,Refeições atrasadas por falta de água,Preparo de alimentos,Simulação educacional
+251,2026-08-10,Rua Daniel de La Touche,10:40:00,2026-08-10 15:11:00,4.52,2,Baixo,"Água saindo fraca, demora para encher o balde",Pressão baixa,Simulação educacional
+252,2026-06-13,Rua Gustavo Barroso,10:00:00,2026-06-13 21:12:00,11.2,3,Médio,Refeições atrasadas por falta de água,Preparo de alimentos,Simulação educacional
+253,2026-07-21,Rua Daniel de La Touche,20:55:00,2026-07-22 12:56:00,16.02,5,Alto,Uso de água mineral para cozinhar,Preparo de alimentos,Simulação educacional
+254,2026-08-06,Rua do Progresso,17:25:00,2026-08-07 01:23:00,7.97,5,Médio,Roupa acumulada sem poder lavar,Atividades domésticas,Simulação educacional
+255,2026-07-18,Avenida Sarney Filho,05:45:00,2026-07-18 10:01:00,4.27,1,Baixo,Impossibilidade de manter a higiene pessoal e da casa,Higiene pessoal,Simulação educacional
+256,2026-04-27,Rua Almirante Tamandaré,05:50:00,2026-04-27 13:57:00,8.12,6,Médio,Impossibilidade de manter a higiene pessoal e da casa,Higiene pessoal,Simulação educacional
+257,2026-05-13,Rua Daniel de La Touche,17:25:00,2026-05-14 06:32:00,13.12,4,Alto,Impossibilidade de manter a higiene pessoal e da casa,Higiene pessoal,Simulação educacional
+258,2026-06-10,Rua Santa Júlia,16:00:00,2026-06-10 23:49:00,7.82,8,Médio,Dificuldade para preparar alimentos,Preparo de alimentos,Simulação educacional
+259,2026-09-21,Rua Santa Júlia,07:00:00,2026-09-21 19:11:00,12.18,9,Alto,Pressão muito baixa no chuveiro,Pressão baixa,Simulação educacional
+260,2026-04-09,Rua do Ribeirão,06:15:00,2026-04-09 13:21:00,7.1,3,Médio,Dificuldade para preparar alimentos,Preparo de alimentos,Simulação educacional
+261,2026-04-09,Rua Daniel de La Touche,16:50:00,2026-04-09 22:29:00,5.65,4,Médio,Uso de água mineral para cozinhar,Preparo de alimentos,Simulação educacional
+262,2026-08-25,Rua dos Eucaliptos,06:25:00,2026-08-25 15:26:00,9.02,5,Médio,Roupa acumulada sem poder lavar,Atividades domésticas,Simulação educacional
+263,2026-04-07,Rua Daniel de La Touche,18:35:00,2026-04-07 19:35:00,1.0,6,Baixo,Dificuldade para lavar roupas e limpar a casa,Atividades domésticas,Simulação educacional
+264,2026-09-28,Rua Almirante Tamandaré,12:45:00,2026-09-28 18:58:00,6.22,6,Médio,Roupa acumulada sem poder lavar,Atividades domésticas,Simulação educacional
+265,2026-04-19,Rua Daniel de La Touche,12:55:00,2026-04-19 23:39:00,10.73,2,Médio,Pressão muito baixa no chuveiro,Pressão baixa,Simulação educacional
+266,2026-09-18,Rua Boa Esperança,10:05:00,2026-09-18 14:12:00,4.12,4,Baixo,Reservatório secou antes da água voltar,Armazenamento,Simulação educacional
+267,2026-09-30,Rua Primeiro de Maio,18:55:00,2026-10-01 05:30:00,10.58,4,Médio,Banhos adiados ou reduzidos,Higiene pessoal,Simulação educacional
+268,2026-05-22,  Rua do Ribeirão ,19:15:00,2026-05-22 21:30:00,2.25,1,Baixo,Dificuldade para preparar alimentos,Preparo de alimentos,Simulação educacional
+269,2026-07-04,Rua Santa Júlia,12:40:00,2026-07-05 00:18:00,11.63,5,Alto,Dificuldade para lavar roupas e limpar a casa,Atividades domésticas,Simulação educacional
+270,2026-08-01,Rua Gustavo Barroso,14:30:00,2026-08-01 23:49:00,9.32,1,Médio,Dificuldade para lavar roupas e limpar a casa,Atividades domésticas,Simulação educacional
+271,2026-09-12,Rua Primeiro de Maio,05:35:00,2026-09-12 18:29:00,12.9,4,Alto,Atraso em tarefas domésticas como lavar louça,Atividades domésticas,Simulação educacional
+272,2026-09-11,Rua Daniel de La Touche,15:10:00,2026-09-11 19:05:00,3.92,2,Baixo,Redução da pressão nas torneiras,Pressão baixa,Simulação educacional
+273,2026-05-10,Rua dos Eucaliptos,09:10:00,2026-05-11 00:53:00,15.72,4,Alto,Dificuldade para preparar alimentos,Preparo de alimentos,Simulação educacional
+274,2026-06-12,Rua Almirante Tamandaré,20:20:00,2026-06-13 06:10:00,9.83,7,Alto,Dificuldade para preparar alimentos,Preparo de alimentos,Simulação educacional
+275,2026-06-17,Rua Daniel de La Touche,16:05:00,2026-06-17 21:33:00,5.47,3,Baixo,Higiene de crianças e idosos prejudicada,Higiene pessoal,Simulação educacional
+276,2026-05-10,Rua Primeiro de Maio,07:45:00,2026-05-10 18:13:00,10.47,6,Alto,Dificuldade para preparar alimentos,Preparo de alimentos,Simulação educacional
+277,2026-04-11,Rua Santa Júlia,19:00:00,2026-04-12 09:04:00,14.07,9,Alto,Roupa acumulada sem poder lavar,Atividades domésticas,Simulação educacional
+278,2026-08-25,Rua Santa Júlia,11:50:00,2026-08-25 20:03:00,8.22,9,Alto,Refeições atrasadas por falta de água,Preparo de alimentos,Simulação educacional
+279,2026-08-02,Rua dos Eucaliptos,08:50:00,2026-08-02 21:03:00,12.22,6,Alto,Roupa acumulada sem poder lavar,Atividades domésticas,Simulação educacional
+280,2026-05-11,Rua Daniel de La Touche,11:35:00,2026-05-11 19:04:00,7.48,4,Médio,Impossibilidade de manter a higiene pessoal e da casa,Higiene pessoal,Simulação educacional
+281,2026-06-21,Avenida Sarney Filho,18:25:00,2026-06-22 00:59:00,6.57,1,Baixo,Redução da pressão nas torneiras,Pressão baixa,Simulação educacional
+282,2026-08-22,Rua Daniel de La Touche,06:15:00,2026-08-22 20:06:00,13.85,4,Alto,Uso de água mineral para cozinhar,Preparo de alimentos,Simulação educacional
+283,2026-04-25,Rua Gustavo Barroso,04:30:00,2026-04-25 17:19:00,12.82,4,Alto,Roupa acumulada sem poder lavar,Atividades domésticas,Simulação educacional
+284,2026-06-23,Rua dos Eucaliptos,21:55:00,2026-06-24 03:09:00,5.23,4,Médio,Higiene de crianças e idosos prejudicada,Higiene pessoal,Simulação educacional
+285,2026-07-29,Rua Daniel de La Touche,13:20:00,2026-07-30 05:23:00,16.05,2,Alto,Precisou pegar água com vizinho,Armazenamento,Simulação educacional
+286,2026-07-27,Rua Boa Esperança,22:15:00,2026-07-28 00:23:00,2.13,2,Baixo,Dificuldade para lavar roupas e limpar a casa,Atividades domésticas,Simulação educacional
+287,2026-08-31,Rua Primeiro de Maio,20:50:00,2026-09-01 02:57:00,6.12,4,Médio,Banhos adiados ou reduzidos,Higiene pessoal,Simulação educacional
+288,2026-07-20,Rua Primeiro de Maio,06:20:00,2026-07-20 14:18:00,7.97,5,Médio,Refeições atrasadas por falta de água,Preparo de alimentos,Simulação educacional
+289,2026-04-14,Rua dos Eucaliptos,15:15:00,2026-04-15 01:21:00,10.1,5,Alto,Atraso em tarefas domésticas como lavar louça,,Simulação educacional
+290,2026-07-25,Rua Gustavo Barroso,18:20:00,2026-07-26 01:51:00,7.52,5,Médio,"Água saindo fraca, demora para encher o balde",Pressão baixa,Simulação educacional
+291,2026-05-03,Rua dos Eucaliptos,22:30:00,2026-05-04 09:50:00,11.33,5,Alto,Impossibilidade de manter a higiene pessoal e da casa,Higiene pessoal,Simulação educacional
+292,2026-05-07,Rua dos Eucaliptos,07:40:00,2026-05-07 15:17:00,7.62,3,Médio,Roupa acumulada sem poder lavar,Atividades domésticas,Simulação educacional
+293,2026-09-30,Rua Daniel de La Touche,09:35:00,2026-09-30 16:23:00,6.8,3,Médio,Higiene de crianças e idosos prejudicada,Higiene pessoal,Simulação educacional
+294,2026-05-06,Rua dos Eucaliptos,09:45:00,2026-05-06 21:40:00,11.92,6,Alto,Precisou pegar água com vizinho,Armazenamento,Simulação educacional
+295,2026-06-16,Rua Gustavo Barroso,15:40:00,2026-06-16 22:44:00,7.07,5,Médio,Dificuldade para preparar alimentos,Preparo de alimentos,Simulação educacional
+296,2026-06-16,Rua dos Eucaliptos,12:00:00,2026-06-16 18:59:00,6.98,3,Médio,Precisou pegar água com vizinho,Armazenamento,Simulação educacional
+297,2026-06-18,Rua Gustavo Barroso,19:55:00,2026-06-19 04:17:00,8.37,1,Médio,Impossibilidade de manter a higiene pessoal e da casa,Higiene pessoal,Simulação educacional
+298,2026-09-15,Rua Boa Esperança,19:45:00,2026-09-16 04:13:00,8.47,2,Médio,Banhos adiados ou reduzidos,Higiene pessoal,Simulação educacional
+299,2026-08-13,Rua do Ribeirão,16:45:00,2026-08-13 23:56:00,7.18,4,Médio,Atraso em tarefas domésticas como lavar louça,Atividades domésticas,Simulação educacional
+300,2026-06-02,Rua Santa Júlia,03:55:00,2026-06-02 16:48:00,12.88,5,Alto,Refeições atrasadas por falta de água,Preparo de alimentos,Simulação educacional
+301,2026-05-09,Rua dos Eucaliptos,11:15:00,2026-05-09 20:36:00,9.35,7,Alto,Precisou pegar água com vizinho,Armazenamento,Simulação educacional
+302,2026-04-16,Rua Almirante Tamandaré,18:40:00,2026-04-17 02:30:00,7.83,5,Médio,"Caixa d'água esvaziada, rotina familiar interrompida",Armazenamento,Simulação educacional
+303,2026-08-13,Rua Daniel de La Touche,10:10:00,2026-08-13 21:30:00,11.33,6,Alto,Refeições atrasadas por falta de água,Preparo de alimentos,Simulação educacional
+304,2026-09-21,Rua Primeiro de Maio,19:55:00,2026-09-22 03:57:00,8.03,4,Médio,Banhos adiados ou reduzidos,Higiene pessoal,Simulação educacional
+305,2026-06-03,Rua Almirante Tamandaré,08:20:00,2026-06-03 18:04:00,9.73,5,Médio,Redução da pressão nas torneiras,Pressão baixa,Simulação educacional
+306,2026-05-24,Rua dos Eucaliptos,17:35:00,2026-05-25 05:58:00,12.38,5,Alto,Higiene de crianças e idosos prejudicada,Higiene pessoal,Simulação educacional
+307,2026-06-10,Rua Primeiro de Maio,09:45:00,2026-06-10 19:26:00,9.68,5,Médio,"Caixa d'água esvaziada, rotina familiar interrompida",Armazenamento,Simulação educacional
+308,2026-06-28,Rua Almirante Tamandaré,22:10:00,2026-06-29 08:42:00,10.53,5,Alto,Reservatório secou antes da água voltar,Armazenamento,Simulação educacional
+309,2026-06-28,Rua Almirante Tamandaré,21:50:00,2026-06-29 12:21:00,14.52,6,Alto,Atraso em tarefas domésticas como lavar louça,Atividades domésticas,Simulação educacional
+310,2026-06-09,Rua Almirante Tamandaré,21:55:00,2026-06-10 07:00:00,9.08,3,Médio,Higiene de crianças e idosos prejudicada,Higiene pessoal,Simulação educacional
+311,2026-06-01,  Rua do Progresso ,08:50:00,2026-06-01 14:10:00,5.33,2,Baixo,Banhos adiados ou reduzidos,Higiene pessoal,Simulação educacional
+312,2026-04-26,Rua Daniel de La Touche,11:55:00,2026-04-27 03:15:00,15.33,3,Alto,Atraso em tarefas domésticas como lavar louça,Atividades domésticas,Simulação educacional
+313,2026-05-11,Rua Daniel de La Touche,11:35:00,2026-05-11 23:12:00,11.62,3,Alto,Pressão muito baixa no chuveiro,Pressão baixa,Simulação educacional
+314,2026-06-22,Rua do Progresso,09:00:00,2026-06-22 16:31:00,7.52,1,Médio,Banhos adiados ou reduzidos,Higiene pessoal,Simulação educacional
+315,2026-08-15,Rua do Progresso,18:00:00,2026-08-16 05:20:00,11.33,2,Médio,Uso de água mineral para cozinhar,Preparo de alimentos,Simulação educacional
+316,2026-04-10,Rua do Ribeirão,23:30:00,2026-04-11 04:57:00,,2,Baixo,"Caixa d'água esvaziada, rotina familiar interrompida",Armazenamento,Simulação educacional
+317,2026-04-10,Rua Boa Esperança,00:45:00,2026-04-10 10:16:00,9.52,4,Médio,Dificuldade para preparar alimentos,Preparo de alimentos,Simulação educacional
+318,2026-08-18,Rua Gustavo Barroso,14:10:00,2026-08-18 19:38:00,5.47,4,Médio,Uso de água mineral para cozinhar,Preparo de alimentos,Simulação educacional
+319,2026-06-24,Rua Primeiro de Maio,07:35:00,2026-06-24 14:54:00,7.32,3,Médio,Dificuldade para lavar roupas e limpar a casa,Atividades domésticas,Simulação educacional
+320,2026-06-15,Rua Almirante Tamandaré,15:15:00,2026-06-16 00:35:00,9.33,6,Alto,Redução da pressão nas torneiras,Pressão baixa,Simulação educacional
+321,2026-06-23,Rua Santa Júlia,05:50:00,2026-06-23 16:42:00,10.87,6,Alto,Uso de água mineral para cozinhar,Preparo de alimentos,Simulação educacional
+322,2026-04-02,Rua Daniel de La Touche,08:15:00,2026-04-02 19:04:00,10.82,4,Alto,"Caixa d'água esvaziada, rotina familiar interrompida",Armazenamento,Simulação educacional
+323,2026-08-28,Rua Almirante Tamandaré,18:00:00,2026-08-29 00:56:00,6.93,5,Médio,"Água saindo fraca, demora para encher o balde",Pressão baixa,Simulação educacional
+324,2026-09-18,Rua Santa Júlia,06:20:00,2026-09-19 00:47:00,18.45,9,Alto,Precisou pegar água com vizinho,Armazenamento,Simulação educacional
+325,2026-06-19,Rua do Progresso,17:50:00,2026-06-19 21:31:00,3.68,3,Baixo,Uso de água mineral para cozinhar,Preparo de alimentos,Simulação educacional
+326,2026-05-27,Rua Santa Júlia,22:35:00,2026-05-28 04:28:00,5.88,9,Médio,Dificuldade para preparar alimentos,Preparo de alimentos,Simulação educacional
+327,2026-08-19,Rua do Ribeirão,21:40:00,2026-08-20 05:37:00,7.95,2,Médio,Redução da pressão nas torneiras,Pressão baixa,Simulação educacional
+328,2026-08-31,Rua Daniel de La Touche,20:05:00,2026-09-01 07:34:00,11.48,6,Alto,"Água saindo fraca, demora para encher o balde",Pressão baixa,Simulação educacional
+329,2026-08-23,Rua do Progresso,06:40:00,2026-08-23 16:35:00,9.92,2,Médio,Banhos adiados ou reduzidos,Higiene pessoal,Simulação educacional
+330,2026-05-13,Rua Daniel de La Touche,09:40:00,2026-05-13 20:36:00,10.93,3,Médio,Pressão muito baixa no chuveiro,Pressão baixa,Simulação educacional
+331,2026-04-24,Rua do Ribeirão,21:35:00,2026-04-25 02:57:00,5.37,4,Médio,Dificuldade para lavar roupas e limpar a casa,Atividades domésticas,Simulação educacional
+332,2026-07-26,Rua Daniel de La Touche,15:40:00,2026-07-27 00:13:00,8.55,4,Médio,Pressão muito baixa no chuveiro,Pressão baixa,Simulação educacional
+333,2026-06-05,Rua Almirante Tamandaré,19:55:00,2026-06-06 05:59:00,10.07,3,Médio,Dificuldade para lavar roupas e limpar a casa,Atividades domésticas,Simulação educacional
+334,2026-09-27,Rua do Progresso,04:00:00,2026-09-27 11:11:00,7.18,1,Baixo,"Caixa d'água esvaziada, rotina familiar interrompida",Armazenamento,Simulação educacional
+335,2026-04-09,Rua do Ribeirão,09:10:00,2026-04-09 16:43:00,7.55,4,Médio,Refeições atrasadas por falta de água,Preparo de alimentos,Simulação educacional
+336,2026-07-24,Rua dos Eucaliptos,20:30:00,2026-07-25 05:14:00,8.73,7,Alto,Dificuldade para lavar roupas e limpar a casa,Atividades domésticas,Simulação educacional
+337,2026-05-01,Rua dos Eucaliptos,07:40:00,2026-05-01 14:14:00,6.57,4,Médio,"Água saindo fraca, demora para encher o balde",Pressão baixa,Simulação educacional
+338,2026-04-01,Rua Daniel de La Touche,18:20:00,2026-04-02 02:03:00,7.72,6,Médio,Refeições atrasadas por falta de água,Preparo de alimentos,Simulação educacional
+339,2026-05-29,Rua Santa Júlia,08:25:00,2026-05-29 20:29:00,12.07,6,Alto,Precisou pegar água com vizinho,Armazenamento,Simulação educacional
+340,2026-04-29,Rua dos Eucaliptos,03:50:00,2026-04-29 11:14:00,7.4,3,Médio,Roupa acumulada sem poder lavar,Atividades domésticas,Simulação educacional
+341,2026-04-26,Rua Boa Esperança,15:35:00,2026-04-26 23:41:00,8.1,2,Médio,Roupa acumulada sem poder lavar,Atividades domésticas,Simulação educacional
+342,2026-07-12,Rua Almirante Tamandaré,11:40:00,2026-07-13 01:07:00,13.45,3,Alto,Dificuldade para lavar roupas e limpar a casa,,Simulação educacional
+343,2026-05-30,Rua Boa Esperança,19:55:00,2026-05-31 07:00:00,11.08,6,Alto,Higiene de crianças e idosos prejudicada,Higiene pessoal,Simulação educacional
+344,2026-06-22,Avenida Sarney Filho,08:10:00,2026-06-22 11:03:00,2.88,4,Baixo,Dificuldade para lavar roupas e limpar a casa,Atividades domésticas,Simulação educacional
+345,2026-06-10,Rua Gustavo Barroso,04:45:00,2026-06-10 09:49:00,5.07,2,Baixo,Impossibilidade de manter a higiene pessoal e da casa,Higiene pessoal,Simulação educacional
+346,2026-08-21,Rua do Progresso,13:25:00,2026-08-21 19:42:00,6.28,4,Médio,Pressão muito baixa no chuveiro,Pressão baixa,Simulação educacional
+347,2026-09-26,Rua Almirante Tamandaré,11:10:00,2026-09-26 18:42:00,7.53,4,Médio,Pressão muito baixa no chuveiro,Pressão baixa,Simulação educacional
+348,2026-06-01,Rua Gustavo Barroso,20:20:00,2026-06-01 23:09:00,2.82,2,Baixo,"Água saindo fraca, demora para encher o balde",Pressão baixa,Simulação educacional
+349,2026-08-22,Rua Boa Esperança,11:30:00,2026-08-22 19:53:00,8.38,3,Médio,Refeições atrasadas por falta de água,Preparo de alimentos,Simulação educacional
+350,2026-05-23,Rua do Progresso,09:05:00,2026-05-23 17:14:00,8.15,3,Médio,Atraso em tarefas domésticas como lavar louça,Atividades domésticas,Simulação educacional
+351,2026-05-19,Rua Primeiro de Maio,04:30:00,2026-05-19 11:47:00,7.28,6,Médio,Roupa acumulada sem poder lavar,Atividades domésticas,Simulação educacional
+352,2026-05-19,Rua Primeiro de Maio,19:45:00,2026-05-20 05:56:00,10.18,6,Alto,Roupa acumulada sem poder lavar,Atividades domésticas,Simulação educacional
+353,2026-06-25,Rua Almirante Tamandaré,09:00:00,2026-06-25 21:48:00,12.8,4,Alto,Reservatório secou antes da água voltar,Armazenamento,Simulação educacional
+354,2026-08-01,Rua Boa Esperança,21:55:00,2026-08-02 07:52:00,9.95,3,Médio,Uso de água mineral para cozinhar,Preparo de alimentos,Simulação educacional
+355,2026-08-20,Rua dos Eucaliptos,09:20:00,2026-08-20 18:28:00,9.13,7,Alto,Impossibilidade de manter a higiene pessoal e da casa,Higiene pessoal,Simulação educacional
+356,2026-06-06,Rua Daniel de La Touche,10:35:00,2026-06-06 18:46:00,8.18,5,Médio,Pressão muito baixa no chuveiro,Pressão baixa,Simulação educacional
+357,2026-05-23,Rua Santa Júlia,10:30:00,2026-05-23 23:44:00,13.23,6,Alto,"Água saindo fraca, demora para encher o balde",Pressão baixa,Simulação educacional
+358,2026-06-06,Rua Boa Esperança,14:45:00,2026-06-07 00:20:00,9.58,5,Médio,Uso de água mineral para cozinhar,Preparo de alimentos,Simulação educacional
+359,2026-06-24,Rua Gustavo Barroso,08:45:00,2026-06-24 15:43:00,6.97,4,Médio,Higiene de crianças e idosos prejudicada,Higiene pessoal,Simulação educacional
+360,2026-06-26,Avenida Sarney Filho,08:35:00,2026-06-26 11:01:00,2.43,3,Baixo,Dificuldade para preparar alimentos,Preparo de alimentos,Simulação educacional
+6,2026-04-25,Rua Boa Esperança,10:25:00,2026-04-25 20:09:00,9.73,2,Médio,Redução da pressão nas torneiras,Pressão baixa,Simulação educacional
+51,2026-04-01,Rua Primeiro de Maio,09:10:00,2026-04-01 16:29:00,7.32,4,Médio,Dificuldade para lavar roupas e limpar a casa,Atividades domésticas,Simulação educacional
+121,2026-09-08,Rua Daniel de La Touche,15:15:00,2026-09-09 02:44:00,11.48,6,Alto,Roupa acumulada sem poder lavar,Atividades domésticas,Simulação educacional
+191,2026-04-14,Rua dos Eucaliptos,22:45:00,2026-04-15 06:31:00,7.77,3,Médio,Banhos adiados ou reduzidos,Higiene pessoal,Simulação educacional
+251,2026-08-10,Rua Daniel de La Touche,10:40:00,2026-08-10 15:11:00,4.52,2,Baixo,"Água saindo fraca, demora para encher o balde",Pressão baixa,Simulação educacional
+301,2026-05-09,Rua dos Eucaliptos,11:15:00,2026-05-09 20:36:00,9.35,7,Alto,Precisou pegar água com vizinho,Armazenamento,Simulação educacional
