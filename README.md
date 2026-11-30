@@ -81,4 +81,5 @@ A base original foi mantida sem alterações em `dados/`. No notebook, foi criad
    pip install -r requirements.txt
    ```
 2. Abra `analise_falta_agua_vila_palmeira.ipynb` e clique em **Reiniciar e Executar Tudo** (*Restart & Run All*).
+3. ## EXECUTE UM CÓDIGO DE CADA VEZ COMEÇANDO PELO 1 QUE CARREGA OS DADOS, AS PERGUNTAS SÓ FUNCIONAM SE CARREGAR OS DADOS
 
